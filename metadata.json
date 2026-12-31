@@ -1,0 +1,6 @@
+{
+  "name": "CodeSense",
+  "description": "A simple code review bot that reviews student programs and gives practical, plain-English feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
